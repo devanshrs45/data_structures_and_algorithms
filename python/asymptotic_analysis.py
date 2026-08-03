@@ -33,11 +33,13 @@ def asymptotic_sum(nums):
 
 
 def run(func):
+    sum = 0
     for _ in range(10000):
         start = time.perf_counter()
         ans = func([2, 3, 4, 6, 1, 3, 6, 7, 9, 5, 3, 6, 3])
         end = time.perf_counter()
-    print(f"{func} -> {ans}  |  {round(end - start, 5)}")
+        sum += end - start
+    print(f"{func} -> {ans}  |  {round(sum, 5)}")
 
 run(asymptotic_long)
 run(asymptotic_sum)
