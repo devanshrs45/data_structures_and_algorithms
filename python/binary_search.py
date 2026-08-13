@@ -25,13 +25,8 @@ def binary_search_p(nums, element):
 
 
 def binary_search_iteractive(nums, element):
-    middle_pos = (len(nums)) // 2
-    if element == nums[middle_pos]:
-        return middle_pos
-    elif element < nums[middle_pos]:
-        return binary_search_p(nums[:middle_pos], element)
-    else:
-        return binary_search_p(nums[middle_pos+1:], element)
+    #TODO
+    pass
 
 
 print(binary_search([2, 4, 5, 6, 7, 8, 12, 13, 16, 21, 25, 27], 16, 0, 11))
